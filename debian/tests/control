@@ -1,0 +1,3 @@
+Tests: run-examples
+Depends: @, python3-twisted, python3-flask
+Restrictions: needs-internet
