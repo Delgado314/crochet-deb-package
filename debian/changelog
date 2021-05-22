@@ -1,3 +1,11 @@
+crochet (2.0.0-1) experimental; urgency=medium
+
+  * New upstream version 2.0.0.
+  * d/patches: Add async example in patch 0001 to fix lintian
+  'example-unusual-interpreter' by changing python shebang to python3.
+
+ -- Sergio de Almeida Cipriano Junior <sergiosacj@protonmail.com>  Fri, 21 May 2021 22:41:19 -0300
+
 crochet (1.12.0-1) experimental; urgency=medium
 
   * Initial release (Closes: #986715).
