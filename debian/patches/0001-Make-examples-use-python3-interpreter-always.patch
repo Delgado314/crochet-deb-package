@@ -3,8 +3,11 @@ Date: Sat, 10 Apr 2021 15:49:09 -0300
 Subject: Make examples use python3 interpreter always
 Forwarded: not-needed
 
-Fix lintian's 'example-unusual-interpreter'.
+Fix lintian 'example-unusual-interpreter' by changing python
+shebang to python3.
+
 ---
+ examples/async.py       | 2 +-
  examples/blockingdns.py | 2 +-
  examples/downloader.py  | 2 +-
  examples/fromtwisted.py | 2 +-
@@ -12,8 +15,18 @@ Fix lintian's 'example-unusual-interpreter'.
  examples/scheduling.py  | 2 +-
  examples/ssh.py         | 2 +-
  examples/testing.py     | 2 +-
- 7 files changed, 7 insertions(+), 7 deletions(-)
+ 8 files changed, 8 insertions(+), 8 deletions(-)
 
+diff --git a/examples/async.py b/examples/async.py
+index 89f4aef..c28b4a0 100644
+--- a/examples/async.py
++++ b/examples/async.py
+@@ -1,4 +1,4 @@
+-#!/usr/bin/python
++#!/usr/bin/python3
+ """
+ Async/await DNS lookup using Twisted's APIs.
+ """
 diff --git a/examples/blockingdns.py b/examples/blockingdns.py
 index 5239215..24a9f4b 100644
 --- a/examples/blockingdns.py
