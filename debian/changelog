@@ -1,3 +1,10 @@
+crochet (2.0.0-2) unstable; urgency=medium
+
+  * d/control: Update my email.
+  * d/control: Bump Standards-Version to 4.6.0.
+
+ -- Sergio de Almeida Cipriano Junior <sergiosacj@riseup.net>  Thu, 02 Dec 2021 21:42:36 -0300
+
 crochet (2.0.0-1) unstable; urgency=medium
 
   * New upstream version 2.0.0.
