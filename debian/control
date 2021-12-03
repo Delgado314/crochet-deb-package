@@ -2,7 +2,7 @@ Source: crochet
 Section: python
 Priority: optional
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
-Uploaders: Sergio de Almeida Cipriano Junior <sergiosacj@protonmail.com>
+Uploaders: Sergio de Almeida Cipriano Junior <sergiosacj@riseup.net>
 Build-Depends: debhelper-compat (= 13),
                dh-python,
                python3-setuptools,
