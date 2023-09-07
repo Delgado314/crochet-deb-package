@@ -1,3 +1,11 @@
+crochet (2.1.1-1) unstable; urgency=medium
+
+  * New upstream version 2.1.1.
+  * d/control: Bump Standards-Version to 4.6.2, no changes needed.
+  * d/rules: Fix FTBFS after successful build (Closes: #1044332).
+
+ -- Sergio de Almeida Cipriano Junior <sergiosacj@riseup.net>  Thu, 07 Sep 2023 07:46:35 -0300
+
 crochet (2.0.0-2) unstable; urgency=medium
 
   * d/control: Update my email.
