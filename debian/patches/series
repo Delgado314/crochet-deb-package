@@ -1,2 +1,3 @@
 0001-Make-examples-use-python3-interpreter-always.patch
 0002-The-raise-syntax-no-longer-accepts-comma-separated-a.patch
+python3.12.patch
