@@ -1,6 +1,5 @@
 Source: crochet
 Section: python
-Priority: optional
 Maintainer: Debian Python Team <team+python@tracker.debian.org>
 Uploaders: Sergio de Almeida Cipriano Junior <sergiosacj@riseup.net>
 Build-Depends: debhelper-compat (= 13),
@@ -13,7 +12,6 @@ Standards-Version: 4.6.2
 Homepage: https://github.com/itamarst/crochet
 Vcs-Browser: https://salsa.debian.org/python-team/packages/crochet
 Vcs-Git: https://salsa.debian.org/python-team/packages/crochet.git
-Rules-Requires-Root: no
 
 Package: python3-crochet
 Architecture: all
